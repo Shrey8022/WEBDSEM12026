@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Registration Form</title>
+</head>
+<body>
+  <form action="submit.php" method="post">
+    <input type="text" name="name" placeholder="Full name" size="30" required>
+    <br><br>
+
+    <input type="email" name="email" placeholder="you@college.edu" size="30" required>
+    <br><br>
+
+    <input type="text" name="mobile" placeholder="10-digit mobile" size="30"
+           pattern="[0-9]{10}" required
+           oninvalid="if (this.validity.patternMismatch) this.setCustomValidity('Enter exactly 10 digits')"
+           oninput="this.setCustomValidity('')">
+    <br><br>
+
+    <input type="password" name="password" placeholder="Min 6 characters" size="30"
+           minlength="6" required>
+    <br><br>
+
+    <input type="number" name="age" placeholder="Age (17-30)" min="17" max="30" required>
+    <br><br>
+
+    <input type="submit" value="Register">
+  </form>
+</body>
+</html>
