@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nature Gallery</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* Outer Light Blue-Grey Page Background */
+    body {
+      background-color: #dbe4f0;
+      padding: 25px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    /* Main Outer Card Container */
+    .main-wrapper {
+      width: 100%;
+      max-width: 1050px;
+      background-color: #f4f7fb;
+      border: 3px solid #748ffc;
+      border-radius: 18px;
+      box-shadow: 0 8px 25px rgba(60, 80, 120, 0.15);
+      overflow: hidden;
+    }
+
+    /* Top Purple-Blue Gradient Header */
+    header {
+      background: linear-gradient(90deg, #6875e8, #7b88f2);
+      color: #ffffff;
+      padding: 22px 28px;
+      border-radius: 14px 14px 0 0;
+    }
+
+    header h1 {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    /* Subtitle Text */
+    .subtitle {
+      padding: 16px 28px 6px;
+      font-size: 14px;
+      color: #495057;
+      font-weight: 500;
+    }
+
+    /* CSS Grid Gallery (4 Columns x 2 Rows) */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-gap: 18px;
+      padding: 16px 28px 28px;
+    }
+
+    /* Individual White Image Card */
+    .card {
+      background-color: #ffffff;
+      border-radius: 10px;
+      padding: 8px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    /* Hover Effect using transform */
+    .card:hover {
+      transform: translateY(-6px) scale(1.03);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.16);
+    }
+
+    /* Image Styling with width, height, object-fit, border-radius */
+    .card img {
+      width: 100%;
+      height: 135px;
+      object-fit: cover;
+      border-radius: 6px;
+      display: block;
+    }
+
+    /* Caption Styling */
+    .caption {
+      padding: 10px 4px 4px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #343a40;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #e9eff8;
+      color: #495057;
+      text-align: center;
+      padding: 14px;
+      font-size: 13px;
+      font-weight: 500;
+      border-top: 1px solid #d0dcf0;
+    }
+
+    /* Responsive layout for smaller screens */
+    @media (max-width: 768px) {
+      .gallery {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="main-wrapper">
+    <!-- Main Heading -->
+    <header>
+      <h1>Nature Gallery</h1>
+    </header>
+
+    <p class="subtitle">A responsive image gallery webpage built using CSS Grid.</p>
+
+    <!-- 8 Cards Matching Exact Colors from Expected Output -->
+   <section class="gallery">
+      <div class="card">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Shasta%2C_Lake_Siskiyou%2C_SW_view.jpg?width=600" alt="Mountains">
+        <div class="caption">Mountains</div>
+      </div>
+      <div class="card">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lake_near_Sunnig_Grat_summit.JPG?width=600" alt="Lake">
+        <div class="caption">Lake</div>
+      </div>
+      <div class="card">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Stara_planina_suma.jpg?width=600" alt="Forest">
+        <div class="caption">Forest</div>
+      </div>
+      <div class="card">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rub_al_Khali_001.JPG?width=600" alt="Desert">
+        <div class="caption">Desert</div>
+      </div>
+      <div class="card">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Spring_flowers_at_sunset_near_Peridot%2C_AZ.jpg?width=600" alt="Spring">
+        <div class="caption">Spring</div>
+      </div>
+      <div class="card">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Desna_river_Vinn_meadow_2019_G01.jpg?width=600" alt="River">
+        <div class="caption">River</div>
+      </div>
+      <div class="card">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tuolumne_Meadows_Sunset.jpg?width=600" alt="Meadow">
+        <div class="caption">Meadow</div>
+      </div>
+      <div class="card">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sunset_at_Padma_River%2C_Rajshahi_%281%29.jpg?width=600" alt="Twilight">
+        <div class="caption">Twilight</div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Nature Gallery | Photos: Wikimedia Commons</p>
+    </footer>
+  </div>
+</body>
+</html>
